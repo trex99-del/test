@@ -1,0 +1,3 @@
+[console_scripts]
+ik_node = my_robot.ik_node:main
+serial_node = my_robot.serial_node:main

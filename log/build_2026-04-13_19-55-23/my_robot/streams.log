@@ -1,0 +1,29 @@
+[1.152s] Invoking command in '/home/tim/Arm_ws/arm-v2/src/my_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tim/Arm_ws/arm-v2/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tim/Arm_ws/arm-v2/install/my_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot build --build-base /home/tim/Arm_ws/arm-v2/build/my_robot/build install --record /home/tim/Arm_ws/arm-v2/build/my_robot/install.log --single-version-externally-managed install_data
+[1.536s] running egg_info
+[1.568s] writing ../../build/my_robot/my_robot.egg-info/PKG-INFO
+[1.569s] writing dependency_links to ../../build/my_robot/my_robot.egg-info/dependency_links.txt
+[1.569s] writing entry points to ../../build/my_robot/my_robot.egg-info/entry_points.txt
+[1.569s] writing requirements to ../../build/my_robot/my_robot.egg-info/requires.txt
+[1.569s] writing top-level names to ../../build/my_robot/my_robot.egg-info/top_level.txt
+[1.637s] reading manifest file '../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[1.638s] writing manifest file '../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[1.638s] running build
+[1.638s] running build_py
+[1.638s] copying my_robot/ik_node.py -> /home/tim/Arm_ws/arm-v2/build/my_robot/build/lib/my_robot
+[1.638s] copying my_robot/serial_node.py -> /home/tim/Arm_ws/arm-v2/build/my_robot/build/lib/my_robot
+[1.639s] running install
+[1.645s] running install_lib
+[1.677s] copying /home/tim/Arm_ws/arm-v2/build/my_robot/build/lib/my_robot/ik_node.py -> /home/tim/Arm_ws/arm-v2/install/my_robot/lib/python3.12/site-packages/my_robot
+[1.677s] copying /home/tim/Arm_ws/arm-v2/build/my_robot/build/lib/my_robot/serial_node.py -> /home/tim/Arm_ws/arm-v2/install/my_robot/lib/python3.12/site-packages/my_robot
+[1.678s] byte-compiling /home/tim/Arm_ws/arm-v2/install/my_robot/lib/python3.12/site-packages/my_robot/ik_node.py to ik_node.cpython-312.pyc
+[1.679s] byte-compiling /home/tim/Arm_ws/arm-v2/install/my_robot/lib/python3.12/site-packages/my_robot/serial_node.py to serial_node.cpython-312.pyc
+[1.679s] running install_data
+[1.679s] copying package.xml -> /home/tim/Arm_ws/arm-v2/install/my_robot/share/my_robot
+[1.679s] running install_egg_info
+[1.717s] removing '/home/tim/Arm_ws/arm-v2/install/my_robot/lib/python3.12/site-packages/my_robot-0.0.0-py3.12.egg-info' (and everything under it)
+[1.717s] Copying ../../build/my_robot/my_robot.egg-info to /home/tim/Arm_ws/arm-v2/install/my_robot/lib/python3.12/site-packages/my_robot-0.0.0-py3.12.egg-info
+[1.718s] running install_scripts
+[1.921s] Installing ik_node script to /home/tim/Arm_ws/arm-v2/install/my_robot/lib/my_robot
+[1.921s] Installing serial_node script to /home/tim/Arm_ws/arm-v2/install/my_robot/lib/my_robot
+[1.921s] writing list of installed files to '/home/tim/Arm_ws/arm-v2/build/my_robot/install.log'
+[1.951s] Invoked command in '/home/tim/Arm_ws/arm-v2/src/my_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tim/Arm_ws/arm-v2/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tim/Arm_ws/arm-v2/install/my_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot build --build-base /home/tim/Arm_ws/arm-v2/build/my_robot/build install --record /home/tim/Arm_ws/arm-v2/build/my_robot/install.log --single-version-externally-managed install_data
